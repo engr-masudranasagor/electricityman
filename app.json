@@ -13,8 +13,6 @@
     },
     "android": {
       "package": "com.electricityman.app",
-      "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": true,
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#071124"
