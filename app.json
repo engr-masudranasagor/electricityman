@@ -2,6 +2,7 @@
   "expo": {
     "name": "বিদ্যুৎ ম্যান",
     "slug": "electricityman",
+    "owner": "engr-masudranasagor-team",
     "orientation": "landscape",
     "icon": "./assets/images/icon.png",
     "userInterfaceStyle": "dark",
