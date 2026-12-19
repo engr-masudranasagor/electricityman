@@ -1,14 +1,16 @@
-import { Tabs } from 'expo-router';
+import { Stack } from "expo-router";
+import { StatusBar } from "expo-status-bar";
 
-export default function TabsLayout() {
+export default function RootLayout() {
   return (
-    <Tabs
-      screenOptions={{
-        headerShown: false,
-        tabBarStyle: { display: 'none' },
-      }}
-    >
-      <Tabs.Screen name="index" />
-    </Tabs>
+    <>
+      <StatusBar style="light" backgroundColor="#071124" />
+      <Stack
+        screenOptions={{
+          headerShown: false,
+          contentStyle: { backgroundColor: "#071124" },
+        }}
+      />
+    </>
   );
 }
