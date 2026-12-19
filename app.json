@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "বিদ্যুৎ ভাই",
+    "name": "বিদ্যুৎ ম্যান",
     "slug": "electricityman",
     "orientation": "landscape",
     "icon": "./assets/images/icon.png",
@@ -35,6 +35,20 @@
           }
         }
       ]
-    ]
+    ],
+    "version": "1.0.0",
+    "sdkVersion": "52.0.0",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "91d5cede-2f51-4183-abda-27a7cd32d7e4"
+      }
+    }
   }
 }
