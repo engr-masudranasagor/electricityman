@@ -1,16 +1,5 @@
-import { Stack } from "expo-router";
-import { StatusBar } from "expo-status-bar";
+import { Slot } from "expo-router";
 
 export default function RootLayout() {
-  return (
-    <>
-      <StatusBar style="light" backgroundColor="#071124" />
-      <Stack
-        screenOptions={{
-          headerShown: false,
-          contentStyle: { backgroundColor: "#071124" },
-        }}
-      />
-    </>
-  );
+  return <Slot />;
 }
